@@ -2,31 +2,31 @@ Bausslang is a statically typed language and below is a table of the standard ty
 
 Untyped integers/floating points will automatically be assumed to be either a float, double, int or long depending on its given value.
 
-| Type | C-Type | Description | Val / MinVal | MaxVal | Notes |
+| Type | C-Type | Description | Val / MinVal / Range | MaxVal / Precision | Notes |
 |---|---|---|---|---|---|
 | bool | unsigned char | A boolean value | true / false | N/A |  |
-| byte | unsigned char | An unsigned byte | 0 | 255 |  |
-| ushort | unsigned short |  |  |  |  |
-| uint | unsigned int |  |  |  |  |
-| ulong | unsigned long long / unsigned long int / uint64_t |  |  |  |  |
-| ucent | N/A |  |  |  |  |
-| sbyte | char |  |  |  |  |
-| short | short |  |  |  |  |
-| int | int |  |  |  |  |
-| long | long long / long int / int64_t |  |  |  |  |
-| cent | N/A |  |  |  |  |
-| float | float |  |  |  |  |
-| double | double |  |  |  |  |
-| decimal | N/A |  |  |  |  |
-| real | long double |  |  |  |  |
-| void | void |  |  |  |  |
-| ptr | void* |  |  |  |  |
-| ptr:T | T* |  |  |  |  |
-| char | unsigned char / unsigned short / unsigned int |  |  |  |  |
-| schar | char |  |  |  |  |
-| string (alias) | N/A |  |  |  | Alias for: char:immutable[] |
-| size_t | unsigned int / unsigned long long / unsigned long int / uint64_t |  |  |  |  |
-| ptrdiff_t | int / long long / long int / int64_t |  |  |  |  |
-| struct | struct |  |  |  |  |
-| ref struct | N/A |  |  |  |  |
-| object | N/A |  |  |  |  |
+| byte | unsigned char | An unsigned 8 bit integer | 0 | 255 |  |
+| ushort | unsigned short | An unsigned 16 bit integer | 0 | 65535 |  |
+| uint | unsigned int | An unsigned 32 bit integer | 0 | 4294,967295 |  |
+| ulong | unsigned long long / unsigned long int / uint64_t | An unsigned 64 bit integer | 0 | 18446744073709551615 |  |
+| ucent | N/A | An unsigned 128 bit integer | 0 | 340282366920938463463374607431768211455 | Not implemented yet |
+| sbyte | char | A signed 8 bit integer | -128 | 127 |  |
+| short | short | A signed 16 bit integer | -32768 | 32767 |  |
+| int | int | A signed 32 bit integer | -2147483648 | 2147483647 |  |
+| long | long long / long int / int64_t | A signed 64 bit integer | -9223372036854775808 | 9223372036854775807 |  |
+| cent | N/A | A signed 128 bit integer | -170141183460469231731687303715884105728 | 170141183460469231731687303715884105727 | Not implemented yet |
+| float | float | A 32 bit floating point | ±1.5 x 10−45 to ±3.4 x 1038 | ~6-9 digits |  |
+| double | double | A 64 bit floating point | 	±5.0 × 10−324 to ±1.7 × 10308 | ~15-17 digits |  |
+| decimal | N/A | A 128 bit floating point | ±1.0 x 10-28 to ±7.9228 x 1028 | 28-29 digits |  |
+| real | long double | The largest native floating point available (At least 10 bytes, usually 12 or 16) | ? | ? |  |
+| void | void | A void type |  |  |  |
+| ptr | void* | An untyped pointer type |  |  |  |
+| ptr:T | T* | A typed pointer |  |  |  |
+| char | unsigned char / unsigned short / unsigned int | An ASCII / Unicode character |  |  | Defaults to: UTF-16 |
+| schar | char | A signed ASCII character |  |  | Should generally be avoided. Only exists for C compatibility. |
+| string (alias) | N/A | A string type is not a real type in Bausslang and simply an alias to an array of immutable characters. |  |  | Alias for: char:immutable[] - Defaults to: UTF-16 |
+| size_t | unsigned int / unsigned long long / unsigned long int / uint64_t | An unsigned integer that will be 32 bits when compiling to x86 or 64 bits when compiling to x64 | uint.max / ulong.max |  |  |
+| ptrdiff_t | int / long long / long int / int64_t | A signed integer that will be 32 bits when compiling to x86 or 64 bits when compiling to x64 | int.max / long.max |  |  |
+| struct | struct | A data structure type. |  |  |  |
+| ref struct | N/A | A reference data structure type. |  |  | This is similar to classes in other languages. |
+| object | N/A | The default base data type for all **ref structs** |  |  |  |
