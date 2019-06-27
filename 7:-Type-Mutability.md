@@ -1,0 +1,41 @@
+Types in Bausslang are mutable by default but immutability can be set as default for a module by using the **immutable** keyword in the beginning of the module.
+
+Example:
+```
+module mymodule;
+
+immutable;
+
+// Everything below is immutable.
+```
+
+There are 3 different mutabilities in Bausslang.
+
+**Mutable**, **Immutable** and **Const**.
+
+Const types can be converted to immutable.
+Mutable types can be converted to immutable if they're not reference types or if they are copied.
+Both mutable and immutable types can be converted to const.
+Neither immutable or const types can be converted to mutable.
+
+Immutable types are guaranteed not to ever change and cannot have any mutable reference to them.
+Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
+Mutable types have no change guarantees.
+
+Mutability for a type is specified using the **:** symbol.
+
+```
+TYPE:MUTABILITY
+```
+
+Example:
+
+```
+var int:immutable i = 100;
+
+i = 200; // Error ...
+
+var int:const i2 = i;
+
+var int i3 = i2; // Error ...
+```
