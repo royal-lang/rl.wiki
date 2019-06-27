@@ -16,7 +16,7 @@ And then you specify the end of a multi line comment with an asterisk symbol and
 
 ```
 END OF COMMENT */
-``
+```
 
 Example:
 
