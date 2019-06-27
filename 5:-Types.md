@@ -30,3 +30,17 @@ Untyped integers/floating points will automatically be assumed to be either a fl
 | struct | struct | A data structure type. |  |  |  |
 | ref struct | N/A | A reference data structure type. |  |  | This is similar to classes in other languages. |
 | object | N/A | The default base data type for all **ref structs** |  |  |  |
+
+Casting between types is done using the **:** symbol after the variable you want to cast.
+
+```
+VAR:TYPE_TO_CAST_TO
+```
+
+Example:
+
+```
+var signedInteger1 = 100;
+var signedInteger2 = 200;
+var unsignedInteger3 = (signedInteger1:uint + signedInteger2:uint);
+```
