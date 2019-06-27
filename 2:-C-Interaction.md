@@ -11,7 +11,7 @@ The header file value must be a string.
 Example:
 
 ```
-include "stdio.h"
+include "stdio.h";
 ```
 
 To define a function from a header file simply use the **internal** keyword to specify the function signature.
