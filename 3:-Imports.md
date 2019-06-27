@@ -14,3 +14,18 @@ import std.stdio;
 import std.stdio : writeln;
 import std.stdio : writeln readln; // Members are separated by white-spaces.
 ```
+
+Imports doesn't necessarily have to be specified within the global scope of a module. They can be specified locally to a scope within a function etc. which will localize symbols imported to the specific scope.
+
+Ex.
+
+```
+fn myFunction()
+{
+    import std.stdio;
+
+    // std.stdio symbols are available here.
+}
+
+// std.stdio symbols are not available here.
+```
