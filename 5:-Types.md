@@ -22,14 +22,16 @@ Untyped integers/floating points will automatically be assumed to be either a fl
 | void | void | A void type |  |  |  |
 | ptr | void* | An untyped pointer type |  |  |  |
 | ptr:T | T* | A typed pointer |  |  |  |
-| char | unsigned char / unsigned short / unsigned int | An ASCII / Unicode character |  |  | Defaults to: UTF-16 |
+| char | unsigned short | UTF-16 character |  |  |  |
 | schar | char | A signed ASCII character |  |  | Should generally be avoided. Only exists for C compatibility. |
-| string (alias) | N/A | A string type is not a real type in Bausslang and simply an alias to an array of immutable characters. |  |  | Alias for: char:immutable[] - Defaults to: UTF-16 |
+| string (alias) | N/A | A string type is not a real type in Bausslang and simply an alias to an array of immutable characters. |  |  | Alias for: char:immutable[] - UTF-16 |
 | size_t | unsigned int / unsigned long long / unsigned long int / uint64_t | An unsigned integer that will be 32 bits when compiling to x86 or 64 bits when compiling to x64 | uint.max / ulong.max |  |  |
 | ptrdiff_t | int / long long / long int / int64_t | A signed integer that will be 32 bits when compiling to x86 or 64 bits when compiling to x64 | int.max / long.max |  |  |
 | struct | struct | A data structure type. |  |  |  |
 | ref struct | N/A | A reference data structure type. |  |  | This is similar to classes in other languages. |
 | object | N/A | The default base data type for all **ref structs** |  |  |  |
+
+## Casting
 
 Casting between types is done using the **:** symbol after the variable you want to cast.
 
@@ -43,4 +45,17 @@ Example:
 var signedInteger1 = 100;
 var signedInteger2 = 200;
 var unsignedInteger3 = (signedInteger1:uint + signedInteger2:uint);
+```
+
+## String Encoding
+
+By default all strings in memory will be assumed to be UTF-16.
+
+Certain functions will allow this to be changed if another encoding is specified.
+
+Example:
+
+```
+var utf_16_string = "Hello World!";
+write("textfile.txt", utf_16_string, string.encoding.utf8);
 ```
