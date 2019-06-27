@@ -113,6 +113,7 @@ map1.add(1, "Hello 1!");
 map1.add(2, "Hello 2!");
 
 var map2 = [1, "Hello 1!", 2, "Hello 2!"];
+var int:string[] map3 = [1, "Hello 1!", 2, "Hello 2!"];
 
 var message = map1.get(2);
 
