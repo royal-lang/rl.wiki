@@ -59,3 +59,62 @@ Example:
 var utf_16_string = "Hello World!";
 write("textfile.txt", utf_16_string, string.encoding.utf8);
 ```
+
+Strings are not compared by reference in Bausslang by default which means the **==** operators can be used to compare strings properly. This goes for any type of arrays.
+
+To compare references by strings / arrays simply compare the pointers.
+
+Example:
+
+```
+var s1 = "Message1";
+var s2 = "Message2";
+var s3 = s1;
+var s4 = s1.dup;
+
+var r1 = s1 == s2; // false
+var r2 = s1 != s2; // true
+var r3 = s1.ptr == s3.ptr; // true
+var r4 = s1.ptr != s2.ptr; // false
+var r5 = s1 == s4; // true
+var r6 = s1.ptr == s4.ptr; // false
+```
+
+## Arrays
+
+Arrays are specified using the **[** and **]** symbols.
+
+Example:
+
+```
+var a = [1,2,3]; // Whether it's static or dynamic depends on how the content is used.
+var int[] b; // dynamic
+var int[2] c; // static
+
+var value = a.get(1);
+a.set(1, 2);
+
+a.push(3);
+a ~= 3; // Same as a.push(3);
+```
+
+## Associative Arrays / Maps / Hash Maps
+
+Associative arrays are specified similar to arrays but by defining two types using the **:** symbol.
+
+The first type is the key, the second type is the value.
+
+Example:
+
+```
+var int:string[] map1;
+
+map1.add(1, "Hello 1!");
+map1.add(2, "Hello 2!");
+
+var map2 = [1, "Hello 1!", 2, "Hello 2!"];
+
+var message = map1.get(2);
+
+map1.clear();
+```
