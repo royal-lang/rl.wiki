@@ -69,17 +69,17 @@ Example:
 ```
 immutable:
 
-int immutableInt1 = 100;
+var int immutableInt1 = 100;
 
 fn foo()
 {
-    int immutableInt2 = 200;
+    var int immutableInt2 = 200;
 }
 
 mut:
 
 fn foo2()
 {
-    int mutableInt = 300;
+    var int mutableInt = 300;
 }
 ```
