@@ -29,7 +29,7 @@ fn NAME(TEMPLATE_PARAMS)(PARAMS)
 
 Example:
 ```
-fn main(string[] args)
+fn main(string[]:const args)
 {
 }
 
