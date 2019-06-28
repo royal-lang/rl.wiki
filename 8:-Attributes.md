@@ -23,8 +23,8 @@ Example:
 ```
 struct Foo
 {
-    int a;
-    string message;
+    var int a;
+    var string message;
 }
 ```
 
