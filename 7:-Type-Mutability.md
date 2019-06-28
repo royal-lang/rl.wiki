@@ -9,6 +9,23 @@ immutable:
 // Everything below is immutable.
 ```
 
+You can escape the mutability by using the **mut** keyword.
+
+```
+module mymodule;
+
+immutable:
+
+int immutableInt;
+int immutableInt2;
+
+int:mut mutableInt;
+
+mut:
+
+// Everything below is mutable.
+```
+
 There are 3 different mutabilities in Bausslang.
 
 **Mutable**, **Immutable** and **Const**.
