@@ -4,7 +4,7 @@ Example:
 ```
 module mymodule;
 
-immutable;
+immutable:
 
 // Everything below is immutable.
 ```
