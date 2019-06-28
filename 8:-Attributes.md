@@ -15,6 +15,12 @@ Ex. **immutable** will make everything immutable until the **mut** attribute is 
 User-defined attributes are simply compile-time available structs. You set the attribute of a field, function etc. by declaring it before its declaration using the **@** symbol.
 
 ```
+@ATTRIBUTENAME(ATTRIBUTE_PARAMETERS):
+```
+
+Example:
+
+```
 struct Foo
 {
     int a;
@@ -33,6 +39,10 @@ fn foo()
 ### System Attributes
 
 System attributes include access-modifiers and mutability attributes.
+
+```
+ATTRIBUTE:
+```
 
 List of attributes with scope effect:
 
@@ -53,6 +63,8 @@ List of attributes that can be specified to a type: (This can negate scope attri
 * **immutable**
 * **mut**
 * **const**
+
+Example:
 
 ```
 immutable:
