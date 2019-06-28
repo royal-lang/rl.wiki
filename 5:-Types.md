@@ -49,6 +49,12 @@ Example:
 var signedInteger1 = 100;
 var signedInteger2 = 200;
 var unsignedInteger3 = (signedInteger1:uint + signedInteger2:uint);
+
+var mutableReference @= Child; // D equivalent: auto mutableReference = new Child;
+
+// The casts below are implicit but shown to make the example clear.
+var Parent immutableReference = mutableReference:Parent; // Ok.
+var Parent mutableReference2 = immutableReference:Parent; // Not ok.
 ```
 
 ## String Encoding
