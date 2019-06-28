@@ -22,6 +22,8 @@ Immutable types are guaranteed not to ever change and cannot have any mutable re
 Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
 Mutable types have no change guarantees.
 
+Const and immutable types will have all members down their tree const and immutable as well. This is a design choice and ensures type-safety.
+
 Mutability for a type is specified using the **:** symbol.
 
 ```
