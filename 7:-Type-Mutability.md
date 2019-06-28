@@ -42,4 +42,8 @@ var int:const i2 = i;
 var int i3 = i2; // Error ...
 
 var int[]:immutable immutableArray = [1,2,3];
+
+// Actual representation of "string" in Bausslang:
+alias string = char:immutable[];
+// Which means: A dynamic array of immutable chars.
 ```
