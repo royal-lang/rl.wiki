@@ -53,3 +53,21 @@ List of attributes that can be specified to a type: (This can negate scope attri
 * **immutable**
 * **mut**
 * **const**
+
+```
+immutable:
+
+int immutableInt1 = 100;
+
+fn foo()
+{
+    int immutableInt2 = 200;
+}
+
+mut:
+
+fn foo2()
+{
+    int mutableInt = 300;
+}
+```
