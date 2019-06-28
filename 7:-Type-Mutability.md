@@ -16,10 +16,10 @@ module mymodule;
 
 immutable:
 
-int immutableInt;
-int immutableInt2;
+var int immutableInt;
+var int immutableInt2;
 
-int:mut mutableInt;
+var int:mut mutableInt;
 
 mut:
 
