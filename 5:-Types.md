@@ -35,6 +35,10 @@ Untyped integers/floating points will automatically be assumed to be either a fl
 
 Casting between types is done using the **:** symbol after the variable you want to cast.
 
+You cannot cast mutability. Mutability will be inherited from the original value unless the left-hand operand specifies another valid mutability.
+
+Ex. if the left-hand operand is a mutable reference type but it's set to an immutable reference type then a compiler error will be raised.
+
 ```
 VAR:TYPE_TO_CAST_TO
 ```
