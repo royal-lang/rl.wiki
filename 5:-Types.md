@@ -114,6 +114,7 @@ map1.add(2, "Hello 2!");
 
 var int:string[] map2 = [1:"Hello 1!", 2:"Hello 2!"];
 var map3 = [1:"Hello 1!",2:"Hello 2!"];
+var int:string[5] map4; // Capacity of 5.
 
 var message = map1.get(2);
 
