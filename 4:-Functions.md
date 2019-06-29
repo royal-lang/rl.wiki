@@ -1,6 +1,6 @@
 Functions in Bausslang are defined using the **fn** keyword. If there are no return type given to the signature then it will default to **void** as the return type.
 
-```
+```d
 fn NAME()
 {
     ...
@@ -28,7 +28,7 @@ fn NAME(TEMPLATE_PARAMS)(PARAMS)
 ```
 
 Example:
-```
+```d
 fn main(string[]:const args)
 {
 }
@@ -41,7 +41,7 @@ fn T add(T)(T x, T y)
 
 To call a function you just specify its name and then the parameters you wish to pass to it.
 
-```
+```d
 FUNCTION_NAME();
 
 FUNCTION_NAME(PARAMS);
@@ -53,7 +53,7 @@ FUNCTION_NAME(TEMPLATE_PARAMS)(PARAMS);
 
 Example:
 
-```
+```d
 writeln();
 
 writeln("Hello World!");
