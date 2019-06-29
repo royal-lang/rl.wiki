@@ -38,6 +38,8 @@ This will allow avoiding import statements in some cases where you ex. only need
 
 The compiler will only resolve symbols that aren't ambiguous. Ex. if no initial module is given to a symbol and a symbol with the same name exists in multiple modules then the symbol will not be resolved and the compiler will emit an error because the symbol wasn't found.
 
+For faster compilation **automatic imports** can be disabled when compiling which will disable the compiler from doing automatic imports. This is of course not recommended in most cases.
+
 Example:
 
 The following example will compile and print out **Hello World!** despite the import to "std.stdio" missing.
