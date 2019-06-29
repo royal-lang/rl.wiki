@@ -43,7 +43,7 @@ enum Message : string
 ```
 
 ```d
-auto color = Color.green;
+var color = Color.green;
 
 writeln(color);
 writeln(color:int);
@@ -54,5 +54,5 @@ static foreach (c, colors)
 }
 
 int colorInt = color;
-auto colorInt2 = color:int;
+var colorInt2 = color:int;
 ```
