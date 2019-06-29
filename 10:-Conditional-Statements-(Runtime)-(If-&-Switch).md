@@ -43,7 +43,7 @@ All cases must have brackets associated with them to create scopes. This is a li
 
 You can specify a default scope which will be called whenever a given value doesn't match any cases.
 
-Just like an if statement then parentheses are optional for the value.
+Just like an if statement, the parentheses are optional for the value.
 
 ```d
 switch (VALUE) // Or just: switch VALUE
