@@ -53,6 +53,6 @@ static foreach (c, colors)
     pragma(msg, c);
 }
 
-int colorInt = color;
+var int colorInt = color;
 var colorInt2 = color:int;
 ```
