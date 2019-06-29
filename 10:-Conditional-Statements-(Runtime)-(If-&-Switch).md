@@ -47,6 +47,8 @@ You can also specify a final scope which all cases will call (Except for **defau
 
 Just like an if statement, the parentheses are optional for the value.
 
+A value for a switch statement means either a *static value* or a the result of an *expression*.
+
 ```d
 switch (VALUE) // Or just: switch VALUE
 {
