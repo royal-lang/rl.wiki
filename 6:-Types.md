@@ -111,6 +111,32 @@ a.push(3);
 a ~= 3; // Same as a.push(3);
 ```
 
+### Slices
+
+A slice is basically a sub array. It's basically a new array that is referring to a subset of the array it's a slice of.
+
+This means that if you change the slice then you'll also change the original array.
+
+You can create slices of both static and dynamic arrays.
+
+```
+var a = [1,2,3,4,5];
+
+var b = a.slice(1, 3);
+
+b.set(0, 3);
+
+writeln(a);
+writeln(b);
+```
+
+Prints:
+
+```
+[1,3,3,4,5]
+[3,3]
+```
+
 ## Associative Arrays / Maps / Hash Maps
 
 Associative arrays are specified similar to arrays but by defining two types using the **:** symbol.
