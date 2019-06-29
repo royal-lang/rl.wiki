@@ -43,16 +43,17 @@ All cases must have brackets associated with them to create scopes. This is a li
 
 You can specify a default scope which will be called whenever a given value doesn't match any cases.
 
+Just like an if statement then parentheses are optional for the value.
+
 ```d
-switch (VALUE)
+switch (VALUE) // Or just: switch VALUE
 {
     case MATCHING_VALUE
     {
         break;
     }
 
-    case MATCHING_VALUE1
-    case MATCHING_VALUE2
+    case MATCHING_VALUE1,MATCHING_VALUE2
     {
         break;
     }
@@ -72,7 +73,7 @@ switch (VALUE)
 Example:
 
 ```d
-switch (num)
+switch num
 {
     case 1
     {
@@ -80,8 +81,7 @@ switch (num)
         break;
     }
 
-    case 2
-    case 3
+    case 2,3
     {
         writeln("two or three");
         break;
