@@ -39,13 +39,13 @@ You cannot cast mutability. Mutability will be inherited from the original value
 
 Ex. if the left-hand operand is a mutable reference type but it's set to an immutable reference type then a compiler error will be raised.
 
-```
+```d
 VAR:TYPE_TO_CAST_TO
 ```
 
 Example:
 
-```
+```d
 var signedInteger1 = 100;
 var signedInteger2 = 200;
 var unsignedInteger3 = (signedInteger1:uint + signedInteger2:uint);
@@ -68,7 +68,7 @@ Certain functions will allow this to be changed if another encoding is specified
 
 Example:
 
-```
+```d
 var utf_16_string = "Hello World!";
 write("textfile.txt", utf_16_string, string.encoding.utf8);
 ```
@@ -79,7 +79,7 @@ To compare references by strings / arrays simply compare the pointers.
 
 Example:
 
-```
+```d
 var s1 = "Message1";
 var s2 = "Message2";
 var s3 = s1;
@@ -99,7 +99,7 @@ Arrays are specified using the **[** and **]** symbols.
 
 Example:
 
-```
+```d
 var a = [1,2,3]; // Whether it's static or dynamic depends on how the content is used.
 var int[] b; // dynamic
 var int[2] c; // static
@@ -119,7 +119,7 @@ The first type is the key, the second type is the value.
 
 Example:
 
-```
+```d
 var int:string[] map1;
 
 map1.add(1, "Hello 1!");
