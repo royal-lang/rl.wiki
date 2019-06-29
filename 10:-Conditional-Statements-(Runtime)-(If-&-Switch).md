@@ -60,7 +60,7 @@ switch (VALUE) // Or just: switch VALUE
 
     case MATCHING_VALUE_RANGE_1 .. MATCHING_VALUE_RANGE_2
     {
-        break;
+        goto MATCHING_VALUE_FOR_THE_CASE;
     }
 
     default
