@@ -43,6 +43,8 @@ All cases must have brackets associated with them to create scopes. This is a li
 
 You can specify a default scope which will be called whenever a given value doesn't match any cases.
 
+You can also specify a final scope which all cases will call (Except for **default**)
+
 Just like an if statement, the parentheses are optional for the value.
 
 ```d
@@ -64,6 +66,11 @@ switch (VALUE) // Or just: switch VALUE
     }
 
     default
+    {
+        break;
+    }
+
+    final
     {
         break;
     }
@@ -96,6 +103,12 @@ switch num
     default
     {
         writefln("Some other number: %d", num);
+        break;
+    }
+
+    final
+    {
+        writefln("This number had a case: %d", num);
         break;
     }
 }
