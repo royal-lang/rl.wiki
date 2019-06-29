@@ -1,7 +1,7 @@
 Types in Bausslang are mutable by default but immutability can be set as default for a module by using the **immutable** keyword in the beginning of the module.
 
 Example:
-```
+```d
 module mymodule;
 
 immutable:
@@ -11,7 +11,7 @@ immutable:
 
 You can escape the mutability by using the **mut** keyword.
 
-```
+```d
 module mymodule;
 
 immutable:
@@ -43,13 +43,13 @@ Const and immutable types will have all members down their tree const and immuta
 
 Mutability for a type is specified using the **:** symbol.
 
-```
+```d
 TYPE:MUTABILITY
 ```
 
 Example:
 
-```
+```d
 var int:immutable i = 100;
 
 i = 200; // Error ...
