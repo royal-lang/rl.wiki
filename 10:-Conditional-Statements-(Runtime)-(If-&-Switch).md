@@ -43,7 +43,7 @@ All cases must have brackets associated with them to create scopes. This is a li
 
 You can specify a default scope which will be called whenever a given value doesn't match any cases.
 
-You can also specify a final scope which all cases will call (Except for **default**)
+You can also specify a final scope which all cases will call (Except for **default** or cases that **return**)
 
 Just like an if statement, the parentheses are optional for the value.
 
