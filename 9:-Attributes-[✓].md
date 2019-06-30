@@ -1,4 +1,4 @@
-There are two types of attributes in Bausslang.
+There are two types of attributes in Royal.
 
 User-defined attributes and system attributes.
 
