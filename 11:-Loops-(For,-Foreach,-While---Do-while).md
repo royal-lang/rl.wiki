@@ -1,4 +1,4 @@
-There are 3 different types of loops in Bausslang. For loops, foreach loops, while / do-while loops.
+There are 3 different types of loops in Royal. For loops, foreach loops, while / do-while loops.
 
 ## For Loops
 
@@ -26,7 +26,7 @@ for (var i = 0, i < 10, i++)
 
 A foreach loop is a type of loop that iterates over a range of elements or values.
 
-There are three types of foreach loops in Bausslang. A single value iteration loop, a range loop and a key-value loop.
+There are three types of foreach loops in Royal. A single value iteration loop, a range loop and a key-value loop.
 
 Just like for loops then parentheses are optional.
 
