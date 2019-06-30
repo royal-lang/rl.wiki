@@ -20,7 +20,7 @@ sync (OBJECT1, OBJECT2)
 
 Example:
 
-```
+```d
 sync
 {
     sharedCounter++;
@@ -36,7 +36,7 @@ Avoiding deadlocks can be done by using multiple synchronization objects.
 
 Wrong:
 
-```
+```d
 sync foo
 {
     sync bar
@@ -48,7 +48,7 @@ sync foo
 
 Okay: (Bausslang will actually force this upon you if you attempt to directly synchronize another object.)
 
-```
+```d
 sync foo,bar
 {
     foo.update(bar);
@@ -57,7 +57,7 @@ sync foo,bar
 
 You can also set a **ref struct** to be synchronized which will make sure all functions in it are synchronized.
 
-```
+```d
 ref:sync struct Foo
 {
     private:
@@ -92,7 +92,7 @@ Immutable types cannot be shared because they're already thread-safe by nature.
 
 You cannot change a shared type directly. You must **borrow** it using the **:=** operator.
 
-```
+```d
 var int:shared foo = 100;
 
 fn cannotChangeFoo()
