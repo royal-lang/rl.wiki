@@ -1,4 +1,4 @@
-Welcome to the bausslang wiki!
+Welcome to the Royal wiki!
 
 ---
 
