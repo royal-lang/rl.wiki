@@ -1,4 +1,4 @@
-Functions in Bausslang are defined using the **fn** keyword. If there are no return type given to the signature then it will default to **void** as the return type.
+Functions in Royal are defined using the **fn** keyword. If there are no return type given to the signature then it will default to **void** as the return type.
 
 ```d
 fn NAME()
