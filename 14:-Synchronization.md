@@ -90,7 +90,7 @@ foo.update();
 
 Immutable types cannot be shared because they're already thread-safe by nature.
 
-You cannot change a shared type, they're read-only. You can however copy it to a mutable type though.
+You cannot change a shared type directly. You must **borrow** it using the **:=** operator.
 
 ```
 var int:shared foo = 100;
@@ -104,7 +104,11 @@ fn canChangeFoo()
 {
     sync
     {
-        foo++;
+        var int borrowedFoo := foo; // Borrow ownership
+        borrowedFoo++;
+        foo = borrowedFoo; // Return ownership
     }
 }
 ```
+
+The way to shared a variable
