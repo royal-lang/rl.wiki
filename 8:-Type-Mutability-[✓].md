@@ -1,4 +1,4 @@
-Types in Bausslang are mutable by default but immutability can be set as default for a module by using the **immutable** keyword in the beginning of the module.
+Types in Royal are mutable by default but immutability can be set as default for a module by using the **immutable** keyword in the beginning of the module.
 
 Example:
 ```d
@@ -39,7 +39,7 @@ Immutable types are guaranteed not to ever change and cannot have any mutable re
 Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
 Mutable types have no change guarantees.
 
-Const and immutable types will have all members down their tree const and immutable as well. This is a design choice and ensures type-safety. This is different from C++ where you can have a const pointer to a mutable pointer etc. that is not possible in Bausslang.
+Const and immutable types will have all members down their tree const and immutable as well. This is a design choice and ensures type-safety. This is different from C++ where you can have a const pointer to a mutable pointer etc. that is not possible in Royal.
 
 Mutability for a type is specified using the **:** symbol.
 
@@ -60,7 +60,7 @@ var int i3 = i2; // Error ...
 
 var int[]:immutable immutableArray = [1,2,3];
 
-// Actual representation of "string" in Bausslang:
+// Actual representation of "string" in Royal:
 alias string = char:immutable[];
 // Which means: A dynamic array of immutable chars.
 ```
