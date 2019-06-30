@@ -1,4 +1,4 @@
-Since Bausslang is a module based language then instead of including header files you simply import the modules you want to use symbols from.
+Since Royal is a module based language then instead of including header files you simply import the modules you want to use symbols from.
 
 If no specific symbols are specified then all public symbols will be usable.
 
