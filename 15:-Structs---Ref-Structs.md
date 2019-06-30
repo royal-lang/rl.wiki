@@ -53,7 +53,7 @@ Structs in Royal can be implicitly converted to byte arrays and byte arrays can 
 Example:
 
 ```d
-var byte[]:const buffer = message;
+var byte[]buffer = message;
 
 message = buffer;
 ```
