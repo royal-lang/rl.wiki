@@ -1,4 +1,4 @@
-Bausslang has 2 primary conditional statements for runtime conditionals.
+Royal has 2 primary conditional statements for runtime conditionals.
 
 Those are if statements and switch statements.
 
@@ -39,7 +39,7 @@ A case for a switch statement must either **return** from the function, **break*
 
 The value to match with must be available at compile-time.
 
-All cases must have brackets associated with them to create scopes. This is a little different from most other languages that allows them to be omitted. Bausslang is by design explicit about the scopes.
+All cases must have brackets associated with them to create scopes. This is a little different from most other languages that allows them to be omitted. Royal is by design explicit about the scopes.
 
 You can specify a default scope which will be called whenever a given value doesn't match any cases.
 
