@@ -1,4 +1,4 @@
-Enums are constants in Bausslang.
+Enums are constants in Royal.
 
 These are generally different constants than using **var const** which are variable constants which isn't always a compile-time constant.
 
