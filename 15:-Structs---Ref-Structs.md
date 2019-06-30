@@ -48,6 +48,25 @@ message.messageSize = s.length:uint;
 message.message = s;
 ```
 
+Structs in Royal can be implicitly converted to byte arrays and byte arrays can implicitly be converted to structs.
+
+Example:
+
+```
+var const s = "Hello World"!;
+
+var MessagePacket message;
+message.size = (2 + 2 + 4 + s.length);
+message.id = 1001;
+message.messageSize = s.length:uint;
+message.message = s;
+
+
+var byte[]:const buffer = message;
+
+message = buffer;
+```
+
 ## Ref Structs
 
 A **ref struct** ...
