@@ -1,4 +1,4 @@
-Bausslang is a statically typed language and below is a table of the standard types within the language.
+Royal is a statically typed language and below is a table of the standard types within the language.
 
 Untyped integers/floating points will automatically be assumed to be either a float, double, int or long depending on its given value.
 
@@ -73,7 +73,7 @@ var utf_16_string = "Hello World!";
 write("textfile.txt", utf_16_string, string.encoding.utf8);
 ```
 
-Strings are not compared by reference in Bausslang by default which means the **==** operators can be used to compare strings properly. This goes for any type of arrays.
+Strings are not compared by reference in Royal by default which means the **==** operators can be used to compare strings properly. This goes for any type of arrays.
 
 To compare references by strings / arrays simply compare the pointers.
 
