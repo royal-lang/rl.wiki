@@ -1,4 +1,4 @@
-There are two types of comments in Bausslang. Single line comments and multi line comments.
+There are two types of comments in Royal. Single line comments and multi line comments.
 
 You specify a single line comment with two slashes like:
 
