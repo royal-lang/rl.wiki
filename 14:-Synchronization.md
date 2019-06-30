@@ -1,6 +1,6 @@
 ## Synchronization
 
-Synchronization or mutexes are available in Bausslang using the **sync** keyword.
+Synchronization or mutexes are available in Royal using the **sync** keyword.
 
 It's inherently made to avoid deadlocks etc. by allowing multiple objects to be locked etc.
 
@@ -46,7 +46,7 @@ sync foo
 }
 ```
 
-Okay: (Bausslang will actually force this upon you if you attempt to directly synchronize another object.)
+Okay: (Royal will actually force this upon you if you attempt to directly synchronize another object.)
 
 ```d
 sync foo,bar
