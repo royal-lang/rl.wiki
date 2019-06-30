@@ -38,7 +38,7 @@ struct MessagePacket : PacketHeader
 }
 ```
 
-```
+```d
 var const s = "Hello World"!;
 
 var MessagePacket message;
