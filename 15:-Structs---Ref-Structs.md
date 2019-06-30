@@ -1,6 +1,6 @@
 There are two types of structs in Royal. Regular structs known from C that are just plain data and then **ref struct**s which are similar to classes from other languages.
 
-They're different though and can be both value and reference types (despite the **ref** in their type name.)
+**ref struct**s are different though and can be both value and reference types (despite the **ref** in their type name.)
 
 ## Structs
 
