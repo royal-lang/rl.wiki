@@ -110,5 +110,3 @@ fn canChangeFoo()
     }
 }
 ```
-
-The way to shared a variable
