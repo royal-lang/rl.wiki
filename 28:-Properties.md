@@ -22,6 +22,33 @@ A property can also have variables declared within its scope which can only be a
 Example:
 
 ```d
+private:
+var string _name;
+public:
+prop string name
+{
+    get { return _name; }
+    set
+    {
+        _name = newName;
+    }
+}
+```
+
+```d
+prop string name
+{
+    var string _name;
+
+    get { return _name; }
+    set
+    {
+        _name = value;
+    }
+}
+```
+
+```d
 prop string name
 {
     var string _name;
