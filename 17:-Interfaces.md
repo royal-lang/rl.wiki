@@ -6,7 +6,7 @@ A general name pattern for interfaces is to put a capitalized I before their typ
 
 Functions and properties in interfaces must not include a body.
 
-```
+```d
 interface NAME
 {
 }
