@@ -60,4 +60,68 @@ message = buffer;
 
 ## Ref Structs
 
-A **ref struct** ...
+A **ref struct** similar to classes in other languages. The key difference is that it's not always a reference type in Royal. Whether it's a value type or a reference type depends entirely on how it's used and implemented, what type of data it holds and the size of its data. It is however best to assume that a **ref struct** will be a reference type because it will be in most cases where it's used differently than an actual **struct**.
+
+Unlike **struct**s then **ref struct*s cannot be implicitly converted to byte arrays and byte arrays cannot be converted to **ref struct**s either.
+
+Royal only supports single inheritance, but has no limit on amount of interfaces inherited.
+
+```d
+struct NAME
+{
+    ...
+}
+
+struct NAME : INHERITANCE
+{
+    ...
+}
+```
+
+Example:
+
+```d
+ref struct Bar
+{
+    private:
+    string _message;
+
+    protected:
+    this(string message)
+    {
+        _message = message;
+    }
+
+    public:
+    prop string:const message
+    {
+        get { return _message; }
+    }
+}
+
+struct Foo : Bar
+{
+    private:
+    string _name;
+
+    public:
+    this(string name, message)
+    {
+        super(message);
+    }
+
+    prop string:const name
+    {
+        get { return _name; }
+    }
+}
+```
+To create a new **ref struct** you need to use the **@=** operator which creates a new instance.
+
+```d
+var foo @= Foo("Jane Doe", "Hello World!");
+
+writeln("Name: %s, Message: %s", foo.name, foo.message);
+```
+
+Using the **.super** property of a **ref struct** will access the **ref struct**'s parent.
