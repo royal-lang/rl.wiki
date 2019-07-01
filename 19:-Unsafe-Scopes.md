@@ -36,7 +36,7 @@ fn int unsafeFunction()
 }
 ```
 
-```
+```d
 int a = unsafeFunction(); // Error. Cannot call unsafe function from safe scope.
 
 unsafe
