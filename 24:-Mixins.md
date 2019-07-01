@@ -6,6 +6,7 @@ Prior to a mixin statement the module of the mixin statement must be syntactic v
 
 ```d
 mixin(MIXIN_STRING);
+mixin(MIXIN_TEMPLATE);
 
 mixin template NAME(TEMPLATE_PARAMS)
 {
@@ -37,4 +38,24 @@ fn main()
 
     writeln(result);
 }
+```
+
+```d
+mixin template Header
+{
+    uint size;
+    uint id;
+}
+
+struct DataPacket
+{
+    mixin(Header);
+
+    ushort magic;
+}
+
+var DataPacket packet;
+packet.size = 10;
+packet.id = 2002;
+packet.magic = 3;
 ```
