@@ -40,6 +40,8 @@ fn main()
 }
 ```
 
+---
+
 ```d
 mixin template Header
 {
