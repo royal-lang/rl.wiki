@@ -137,27 +137,27 @@ struct BitInteger(size_t bits)
 {
     static switch (bits)
     {
-        case 8
+        static case 8
         {
             var byte value;
         }
-        case 16
+        static case 16
         {
             var ushort value;
         }
-        case 32
+        static case 32
         {
             var uint value;
         }
-        case 64
+        static case 64
         {
             var ulong value;
         }
-        case 128
+        static case 128
         {
             var ucent value;
         }
-        default
+        static default
         {
             static assert(0, "Invalid bits");
         }
