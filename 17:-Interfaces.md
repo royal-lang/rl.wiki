@@ -24,7 +24,7 @@ interface IEntity
 }
 ```
 
-```
+```d
 ref struct Monster : IEntity
 {
     fn revive() { ... }
