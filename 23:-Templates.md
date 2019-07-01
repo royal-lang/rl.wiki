@@ -69,7 +69,7 @@ Royal can also interfere the template types based on the given parameters to a f
 
 Example:
 
-```
+```d
 fn copy(T)(T source, out T destination)
 {
     destination = source;
