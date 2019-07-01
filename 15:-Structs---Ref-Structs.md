@@ -129,3 +129,101 @@ Using the **.super** property of a **ref struct** will access the **ref struct**
 ```d
 var bar = foo.super;
 ```
+
+### Virtual Functions
+
+A virtual function is a function that may be override by any child instances.
+
+Virtual functions are only supported by **ref struct**s.
+
+```d
+ref struct Bar
+{
+    public:
+    virtual fn baz()
+    {
+        writeln("Bar");
+    }
+}
+
+ref struct Foo : Bar
+{
+    override fn baz()
+    {
+        writeln("Foo");
+
+        super.baz();
+    }
+}
+
+ref struct Boo : Bar
+{
+    override fn baz()
+    {
+        writeln("Boo");
+    }
+}
+
+...
+
+var foo @= Foo;
+var boo @= Boo;
+
+foo.baz();
+boo.baz();
+```
+
+Output:
+
+```d
+Foo
+Bar
+Boo
+```
+
+### Abstract Functions
+
+Abstract functions are similar to virtual functions. The key difference is that they don't need an initial body and the first child of its inheritance tree must implement it.
+
+You don't need the **override** keyword for abstract functions unless you override a parent implementation of it.
+
+Just like virtual functions then abstract functions are only supported by **ref struct**s.
+
+```d
+ref struct Bar
+{
+    public:
+    abstract fn baz();
+}
+
+ref struct Foo : Bar
+{
+    fn baz()
+    {
+        writeln("Foo");
+    }
+}
+
+ref struct Boo : Bar
+{
+    fn baz()
+    {
+        writeln("Boo");
+    }
+}
+
+...
+
+var foo @= Foo;
+var boo @= Boo;
+
+foo.baz();
+boo.baz();
+```
+
+Output:
+
+```d
+Foo
+Boo
+```
