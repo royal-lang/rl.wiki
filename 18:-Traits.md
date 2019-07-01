@@ -6,7 +6,7 @@ They're useful for types you do not control yourself but want to share functiona
 
 A general naming convention for traits is to always have **Trait** as part of their name.
 
-```
+```d
 trait NAME
 {
 }
