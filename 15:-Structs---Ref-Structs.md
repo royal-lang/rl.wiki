@@ -62,7 +62,7 @@ message = buffer;
 
 A **ref struct** similar to classes in other languages. The key difference is that it's not always a reference type in Royal. Whether it's a value type or a reference type depends entirely on how it's used and implemented, what type of data it holds and the size of its data. It is however best to assume that a **ref struct** will be a reference type because it will be in most cases where it's used differently than an actual **struct**.
 
-Unlike **struct**s then **ref struct*s cannot be implicitly converted to byte arrays and byte arrays cannot be converted to **ref struct**s either.
+Unlike **struct**s then **ref struct**s cannot be implicitly converted to byte arrays and byte arrays cannot be converted to **ref struct**s either.
 
 Royal only supports single inheritance, but has no limit on amount of interfaces inherited.
 
