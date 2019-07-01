@@ -1,5 +1,7 @@
 There are two types of compile-time conditionals in Royal. The **version** statement and actual conditional statements like **static if** and **static switch**.
 
+Static statements does not create a scope which is why they are useful in the creation of fields etc.
+
 ## Version
 
 The **version** statement is used to declare scopes only available during specific versions etc.
