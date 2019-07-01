@@ -51,7 +51,7 @@ struct Point3d
 {
     static foreach (name, names)
     {
-        enum varName = "var int " ~ name ~ ";
+        enum varName = "var int " ~ name ~ ";";
 
         mixin(varName);
     }
