@@ -227,3 +227,39 @@ Output:
 Foo
 Boo
 ```
+
+## Constructors
+
+A constructor is used to initialize a type, whether a **struct** or **ref struct**.
+
+For a **struct** if no constructor has been declared then it will have a default constructor that takes each of its fields as parameters in the order they were declared.
+
+For a **ref struct** if no constructor has been declared then it will have a default constructor that takes no parameters.
+
+A **struct** cannot have a default constructor with no parameters.
+
+```d
+ref struct Foo
+{
+    this()
+    {
+        ...
+    }
+}
+```
+
+Just like constructors a struct can also have a destructor which will be called when the struct is getting freed for memory.
+
+Destructors are declared using the **destroy** keyword.
+
+You cannot allocate memory in a destructor.
+
+```d
+ref struct Foo
+{
+    destroy()
+    {
+        ...
+    }
+}
+```
