@@ -1,5 +1,7 @@
 Functions in Royal are defined using the **fn** keyword. If there are no return type given to the signature then it will default to **void** as the return type.
 
+Royal allows for functions to be nested within each other.
+
 ```d
 fn NAME()
 {
