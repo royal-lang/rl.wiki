@@ -126,6 +126,6 @@ writeln("Name: %s, Message: %s", foo.name, foo.message);
 
 Using the **.super** property of a **ref struct** will access the **ref struct**'s parent.
 
-```
+```d
 var bar = foo.super;
 ```
