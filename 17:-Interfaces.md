@@ -31,14 +31,14 @@ ref struct Monster : IEntity
 
     fn kill() { ... }
 
-    string EntityTypeName { get { return "Monster"; } }
+    prop string EntityTypeName { get { return "Monster"; } }
 }
 
 ref struct Player : IEntity // Error: Player does not implement: fn IEntity.kill();
 {
     fn revive() { ... }
 
-    string EntityTypeName { get { return "Player"; } }
+    prop string EntityTypeName { get { return "Player"; } }
 }
 ```
 
