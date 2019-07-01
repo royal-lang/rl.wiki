@@ -67,12 +67,12 @@ Unlike **struct**s then **ref struct**s cannot be implicitly converted to byte a
 Royal only supports single inheritance, but has no limit on amount of interfaces inherited.
 
 ```d
-struct NAME
+ref struct NAME
 {
     ...
 }
 
-struct NAME : INHERITANCE
+ref struct NAME : INHERITANCE
 {
     ...
 }
@@ -137,6 +137,15 @@ A virtual function is a function that may be override by any child instances.
 Virtual functions are only supported by **ref struct**s.
 
 ```d
+virtual fn NAME()
+{
+    ...
+}
+
+... (Other Royal Function Definitions)
+```
+
+```d
 ref struct Bar
 {
     public:
@@ -188,6 +197,12 @@ Abstract functions are similar to virtual functions. The key difference is that 
 You don't need the **override** keyword for abstract functions unless you override a parent implementation of it.
 
 Just like virtual functions then abstract functions are only supported by **ref struct**s.
+
+```d
+abstract fn NAME();
+
+... (Other Royal Function Definitions)
+```
 
 ```d
 ref struct Bar
