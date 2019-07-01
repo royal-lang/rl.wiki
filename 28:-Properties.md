@@ -33,3 +33,7 @@ prop string name
     }
 }
 ```
+
+```d
+prop string name { get; set; }
+```
