@@ -30,14 +30,14 @@ There are 3 different mutabilities in Bausslang.
 
 **Mutable**, **Immutable** and **Const**.
 
-Const types can be converted to immutable.
-Mutable types can be converted to immutable if they're not reference types or if they are copied.
-Both mutable and immutable types can be converted to const.
-Neither immutable or const types can be converted to mutable.
+* Const types can be converted to immutable.
+* Mutable types can be converted to immutable if they're not reference types or if they are copied.
+* Both mutable and immutable types can be converted to const.
+* Neither immutable or const types can be converted to mutable.
 
-Immutable types are guaranteed not to ever change and cannot have any mutable reference to them.
-Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
-Mutable types have no change guarantees.
+* Immutable types are guaranteed not to ever change and cannot have any mutable reference to them.
+* Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
+* Mutable types have no change guarantees.
 
 Const and immutable types will have all members down their tree const and immutable as well. This is a design choice and ensures type-safety. This is different from C++ where you can have a const pointer to a mutable pointer etc. that is not possible in Royal.
 
