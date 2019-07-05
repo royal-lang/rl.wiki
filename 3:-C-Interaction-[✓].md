@@ -46,6 +46,6 @@ fn printf(string:const message)
 
   var cstring = message.toStringz();
 
-  printf(cstring);
+  printf(cstring); // Calls the internal printf() and not itself.
 }
 ```
