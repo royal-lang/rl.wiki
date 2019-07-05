@@ -8,13 +8,15 @@ Enums can either contain multiple values or be a single value.
 
 Enums do not have any address and the value is copied whenever used.
 
+The default type of an enum is **int** (32bit signed integer) if no type has been specified.
+
 ```d
 enum NAME = VALUE;
 
 enum NAME
 {
-    VALUE1,
-    VALUE2 = 2 
+    VALUE1;
+    VALUE2 = 2;
 }
 
 enum NAME : TYPE // TYPE specifies what type all values must be.
