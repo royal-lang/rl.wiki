@@ -25,5 +25,27 @@ internal ROYAL_FUNCTION_DEFINITION;
 Example:
 
 ```d
-internal fn printf(string message);
+alias CSTRING = ptr:byte;
+
+internal fn printf(CSTRING message);
+```
+
+You can create safe wrappers around functions that you import internally from C.
+
+Example:
+
+```d
+// An actual implementation of printf() in Royal.
+fn printf(string:const message)
+{
+  include "stdio.h";
+  
+  alias CSTRING = ptr:byte;
+
+  internal fn printf(CSTRING message);
+
+  var cstring = message.toStringz();
+
+  printf(cstring);
+}
 ```
