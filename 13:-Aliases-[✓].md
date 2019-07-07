@@ -1,4 +1,4 @@
-Aliases are similar to **#define** except for that they don't allow for any arbitrary piece of code.
+Aliases are similar to C/C++'s **#define** except for that they don't allow for any arbitrary piece of code.
 
 Aliases only allows for syntactically valid Royal expressions and types. This ensures safety when using aliases.
 
