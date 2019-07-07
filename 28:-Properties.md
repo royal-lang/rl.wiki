@@ -17,7 +17,7 @@ Both the **get** and **set** expressions are optional but one of them must be pr
 
 A property with both the **get** and **set** without any expressions but declared will be the same as a **variable**. These can be used to trigger invariants etc.
 
-A property can also have variables declared within its scope which can only be accessed by its getter or setter.
+A property can also have a single variable declared within its scope which can only be accessed by its getter or setter.
 
 Example:
 
