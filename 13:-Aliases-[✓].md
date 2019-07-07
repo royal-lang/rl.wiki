@@ -1,6 +1,6 @@
 Aliases are similar to **#define** except for that they don't allow for any arbitrary piece of code.
 
-Aliases only allows for syntactically valid Bausslang expressions and types. This ensures safety when using aliases.
+Aliases only allows for syntactically valid Royal expressions and types. This ensures safety when using aliases.
 
 ```d
 alias NAME = EXPRESSION_OR_TYPE;
