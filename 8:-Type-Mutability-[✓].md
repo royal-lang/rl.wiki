@@ -35,6 +35,10 @@ There are 3 different mutabilities in Bausslang.
 * Both mutable and immutable types can be converted to const.
 * Neither immutable or const types can be converted to mutable.
 
+* Immutable types can only be initialized in constructors.
+* Const types can be initialized anywhere.
+* Mutable types can be initialized anywhere.
+
 * Immutable types are guaranteed not to ever change and cannot have any mutable reference to them.
 * Const types may be changed from a mutable reference to the same type but the const type itself cannot be changed.
 * Mutable types have no change guarantees.
