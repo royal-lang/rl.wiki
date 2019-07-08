@@ -58,6 +58,7 @@ List of attributes without scope effect: (Ties to the next declaration.)
 
 * **unsafe**
 * **trusted**
+* **throwing**
 
 List of attributes that can be specified to a type: (This can negate scope attributes as well.)
 
