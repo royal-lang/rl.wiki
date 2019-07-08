@@ -27,14 +27,14 @@ Example:
 ```d
 struct PacketHeader
 {
-    ushort size;
-    ushort id;
+    var ushort size;
+    var ushort id;
 }
 
 struct MessagePacket : PacketHeader
 {
-    uint messageSize;
-    string message;
+    var uint messageSize;
+    var string message;
 }
 ```
 
@@ -84,7 +84,7 @@ Example:
 ref struct Bar
 {
     private:
-    string _message;
+    var string _message;
 
     protected:
     this(string message)
@@ -102,7 +102,7 @@ ref struct Bar
 struct Foo : Bar
 {
     private:
-    string _name;
+    var string _name;
 
     public:
     this(string name, message)
