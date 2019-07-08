@@ -14,4 +14,6 @@ Example:
 var string:const message = "Hello World!";
 
 var value = getValue();
+
+var integer = 100;
 ```
