@@ -44,3 +44,16 @@ unsafe
     var int b = unsafeFunction(); // Okay.
 }
 ```
+
+```d
+trusted:
+fn int trustedFn()
+{
+    unsafe
+    {
+        return unsafeFunction();
+    }
+}
+
+var int c = trustedFn(); // Okay in safe scope.
+```
