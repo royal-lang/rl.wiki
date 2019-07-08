@@ -25,10 +25,12 @@ unsafe
 Example:
 
 ```d
-internal fn int cFunction();
-
 fn int unsafeFunction()
 {
+    include "c_header.h";
+
+    internal fn int cFunction();
+
     unsafe
     {
         return cFunction();
