@@ -18,10 +18,10 @@ var shortGenericType(int) b;
 
 ...
 
-alias powMul(x,y,z) = (x ^^ y) * z;
+alias sq(x,y) = x *y;
 
 var int x = 10;
 var int y = 10;
 
-var int z = powMul(x,y, 5); // Translates to: var int z = (x ^^ y) * 5;
+var int z = sq(x, y); // Translates to: var int z = x * y;
 ```
