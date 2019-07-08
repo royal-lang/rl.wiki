@@ -99,7 +99,7 @@ ref struct Bar
     }
 }
 
-struct Foo : Bar
+ref struct Foo : Bar
 {
     private:
     var string _name;
