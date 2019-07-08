@@ -18,7 +18,7 @@ var shortGenericType(int) b;
 
 ...
 
-alias sq(x,y) = x *y;
+alias sq(x,y) = x * y;
 
 var int x = 10;
 var int y = 10;
