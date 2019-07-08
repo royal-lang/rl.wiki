@@ -37,10 +37,10 @@ fn int unsafeFunction()
 ```
 
 ```d
-int a = unsafeFunction(); // Error. Cannot call unsafe function from safe scope.
+var int a = unsafeFunction(); // Error. Cannot call unsafe function from safe scope.
 
 unsafe
 {
-    int b = unsafeFunction(); // Okay.
+    var int b = unsafeFunction(); // Okay.
 }
 ```
