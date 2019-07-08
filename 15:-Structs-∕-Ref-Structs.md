@@ -105,7 +105,7 @@ ref struct Foo : Bar
     var string _name;
 
     public:
-    this(string name, message)
+    this(string name, string message)
     {
         super(message);
     }
