@@ -44,7 +44,12 @@ fn NAME()
         ASSERTS
     }
 
-    return
+    return // Using return as a variable in the body will yield the return value.
+    {
+        ASSERTS
+    }
+
+    return(RETURNVALUE_NAME)
     {
         ASSERTS
     }
