@@ -34,17 +34,17 @@ ref struct Date
 
 Function contracts are created using nested functions with special names.
 
-For the **in** contract simply create a function like **fn __in();** and for **return / out** contracts create a function like **fn __return(returnValue);**
+For the **in** contract simply create a scope using the **in** keyword and for **return / out** contracts create a scope using the **return** keyword.
 
 ```d
 fn NAME()
 {
-    fn __in()
+    in
     {
         ASSERTS
     }
 
-    fn __return()
+    return
     {
         ASSERTS
     }
@@ -56,12 +56,12 @@ Example:
 ```d
 fn int div(int x, int y)
 {
-    fn __in()
+    in
     {
         assert(x != 0 && y != 0);
     }
 
-    fn __return(int returnValue)
+    return(int returnValue)
     {
         assert(returnValue > 0);
     }
@@ -75,9 +75,9 @@ var result = div(10, 10); // Ok.
 
 ...
 
-var result = div(10, 20); // Assert error from fn __return();
+var result = div(10, 20); // Assert error from return();
 
 ...
 
-var result = div(0, 5); // Assert error from fn __in();
+var result = div(0, 5); // Assert error from in();
 ```
